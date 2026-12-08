@@ -14,6 +14,12 @@ AI Agent 构建者 · 内容创作者
   </a>
 </p>
 
+<details>
+  <summary>扫码关注公众号「派温正在生成」 / WeChat QR Code</summary>
+  <br />
+  <img src="./assets/wechat-qrcode.png" width="240" alt="微信公众号：派温正在生成" />
+</details>
+
 </div>
 
 ---
