@@ -46,11 +46,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#9190](https://github.com/yetone/magpie/issues/9190) in [yetone/magpie](https://github.com/yetone/magpie)
-2. 🎉 Merged PR [#1726](https://github.com/BytePioneer-AI/codex-host/pull/1726) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-3. 💪 Opened PR [#1726](https://github.com/BytePioneer-AI/codex-host/pull/1726) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-4. ❗ Opened issue [#1725](https://github.com/BytePioneer-AI/codex-host/issues/1725) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-5. 🎉 Merged PR [#1627](https://github.com/BytePioneer-AI/codex-host/pull/1627) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+1. 🚀 Published release [v5.4.2 · 辉光修复与国内手势资源](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4.2) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
+2. 🚀 Published release [v5.4.1 · 手势资源加载修复](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4.1) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
+3. 🚀 Published release [粒子圣诞树 v5.4 · 星光加载提示](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
+4. 🚀 Published release [粒子圣诞树 v1.0.2 · 加载提示与渲染优化](https://github.com/paiwoo/christmas-tree/releases/tag/v1.0.2) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
+5. 🚀 Published release [粒子圣诞树 v1.0.1 · 双语说明与许可更新](https://github.com/paiwoo/christmas-tree/releases/tag/v1.0.1) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
 <!--END_SECTION:activity-->
 
 </details>
