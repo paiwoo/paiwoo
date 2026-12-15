@@ -32,25 +32,33 @@ AI Agent 构建者 · 内容创作者
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/paiwoo/paiwoo/output/github-snake.svg" />
 </picture>
 
+<!--START_SECTION:projects-->
+<!-- featured: arc-film-skill,christmas-tree,codexhost-task-chimes -->
+<p align="center">📌 <a href="https://github.com/paiwoo/arc-film-skill">Arc Film</a> · <a href="https://github.com/paiwoo/christmas-tree">粒子圣诞树</a> · <a href="https://github.com/paiwoo/codexhost-task-chimes">Task Chimes</a></p>
+<!--END_SECTION:projects-->
+
 ---
 
 ### 🤝 Open Source Contributions / 开源贡献
 
+<!--START_SECTION:contributions-->
 | Repository | Merged PRs | Focus / 主要贡献 |
 | --- | :---: | --- |
-| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr+author%3Apaiwoo+is%3Amerged) | **10** | Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复 |
+| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr+author%3Apaiwoo+is%3Amerged) | **11** | Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复 |
 | [**xintaofei/deepseek-acp**](https://github.com/xintaofei/deepseek-acp/pull/9) | **1** | 升级内置 DSH runtime 至 `0.2.1-rc.2` |
 | [**Jecvay/paseo-dsh-direct**](https://github.com/Jecvay/paseo-dsh-direct/pull/82) | **1** | 保留问题回复并修复晚启动桥接清理逻辑 |
+| [**sduhantao-maker/codexhost-second-brain**](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2) | **1** | 识别 Windows 独立安装的 Codex CLI |
+<!--END_SECTION:contributions-->
 
 <details>
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v5.4.2 · 辉光修复与国内手势资源](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4.2) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
-2. 🚀 Published release [v5.4.1 · 手势资源加载修复](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4.1) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
-3. 🚀 Published release [粒子圣诞树 v5.4 · 星光加载提示](https://github.com/paiwoo/christmas-tree/releases/tag/v5.4) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
-4. 🚀 Published release [粒子圣诞树 v1.0.2 · 加载提示与渲染优化](https://github.com/paiwoo/christmas-tree/releases/tag/v1.0.2) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
-5. 🚀 Published release [粒子圣诞树 v1.0.1 · 双语说明与许可更新](https://github.com/paiwoo/christmas-tree/releases/tag/v1.0.1) in [paiwoo/christmas-tree](https://github.com/paiwoo/christmas-tree)
+1. 💪 Opened PR [#2312](https://github.com/BytePioneer-AI/codex-host/pull/2312) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+2. 🎉 Merged PR [#2](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2) in [sduhantao-maker/codexhost-second-brain](https://github.com/sduhantao-maker/codexhost-second-brain)
+3. 🚀 Published release [Task Chimes v0.3.0 · 任务提示音](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.3.0) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
+4. ❗ Opened issue [#2](https://github.com/dooublemai-boop/codexhost-pet-companion/issues/2) in [dooublemai-boop/codexhost-pet-companion](https://github.com/dooublemai-boop/codexhost-pet-companion)
+5. ❗ Opened issue [#148](https://github.com/BytePioneer-AI/codexhost-extensions-registry/issues/148) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
 <!--END_SECTION:activity-->
 
 </details>

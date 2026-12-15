@@ -2,21 +2,54 @@ name: Update Recent Activity
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    # Avoid the top of the hour. GitHub may delay scheduled runs.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
+    inputs:
+      preview_only:
+        description: 'Check changes without pushing'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
 jobs:
-  build:
+  refresh:
+    if: github.repository == 'paiwoo/paiwoo' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: jamesgeorge007/github-activity-readme@v0.5.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check ranking and generation
+        run: node --test tests/*.test.mjs
+      - name: Read public data and prepare the README
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
-          MAX_LINES: 5
-          COMMIT_MSG: "chore: update recent GitHub activity"
+          script: |
+            const { pathToFileURL } = require('node:url')
+            const { update } = await import(pathToFileURL(process.cwd() + '/scripts/profile.mjs').href)
+            const { pins, featured, merged } = await update(github, true)
+            await core.summary.addHeading('Paiven · Profile', 2)
+              .addTable([
+                ['README 精选', featured.join(' · ') || '—'],
+                ['GitHub 原生置顶（只读）', pins.join(' · ') || '—'],
+                ['Merged PRs', String(merged)]
+              ]).write()
+      - name: Review the difference
+        run: |
+          git diff --check -- README.md
+          git diff --stat -- README.md
+      - name: Save only a changed README
+        if: github.event_name == 'schedule' || !inputs.preview_only
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'chore: update featured projects and public contributions' -- README.md
+          git push origin HEAD:main

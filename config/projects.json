@@ -1,0 +1,39 @@
+{
+  "owner": "paiwoo",
+  "limit": 3,
+  "requireReady": true,
+  "replaceGap": 8,
+  "boostDays": 30,
+  "exclude": [],
+  "projects": {
+    "arc-film-skill": {
+      "title": "Arc Film",
+      "link": "https://github.com/paiwoo/arc-film-skill/blob/main/examples/orbit.mp4",
+      "priority": 8,
+      "visual": true,
+      "guide": true
+    },
+    "christmas-tree": {
+      "title": "粒子圣诞树",
+      "series": "tree",
+      "visual": true
+    },
+    "codexhost-task-chimes": {
+      "title": "Task Chimes",
+      "link": "https://github.com/paiwoo/codexhost-task-chimes/releases/latest",
+      "guide": true
+    },
+    "christmas-tree-skill": {
+      "title": "圣诞树 DIY",
+      "series": "tree",
+      "guide": true,
+      "visual": true
+    }
+  },
+  "contributions": {
+    "BytePioneer-AI/codex-host": "Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复",
+    "xintaofei/deepseek-acp": "升级内置 DSH runtime 至 `0.2.1-rc.2`",
+    "Jecvay/paseo-dsh-direct": "保留问题回复并修复晚启动桥接清理逻辑",
+    "sduhantao-maker/codexhost-second-brain": "识别 Windows 独立安装的 Codex CLI"
+  }
+}
