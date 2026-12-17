@@ -44,7 +44,7 @@ AI Agent 构建者 · 内容创作者
 <!--START_SECTION:contributions-->
 | Repository | Merged PRs | Focus / 主要贡献 |
 | --- | :---: | --- |
-| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr+author%3Apaiwoo+is%3Amerged) | **16** | Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复 |
+| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr+author%3Apaiwoo+is%3Amerged) | **17** | Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复 |
 | [**xintaofei/deepseek-acp**](https://github.com/xintaofei/deepseek-acp/pull/9) | **1** | 升级内置 DSH runtime 至 `0.2.1-rc.2` |
 | [**Jecvay/paseo-dsh-direct**](https://github.com/Jecvay/paseo-dsh-direct/pull/82) | **1** | 保留问题回复并修复晚启动桥接清理逻辑 |
 | [**sduhantao-maker/codexhost-second-brain**](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2) | **1** | 识别 Windows 独立安装的 Codex CLI |
@@ -54,7 +54,7 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2386](https://github.com/BytePioneer-AI/codex-host/issues/2386#issuecomment-7786851125) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+1. 🎉 Merged PR [#2378](https://github.com/BytePioneer-AI/codex-host/pull/2378) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
 2. 🗣 Commented on [#42450](https://github.com/openai/codex/issues/42450#issuecomment-7784576526) in [openai/codex](https://github.com/openai/codex)
 3. 🗣 Commented on [#10476](https://github.com/yetone/magpie/issues/10476#issuecomment-7784575263) in [yetone/magpie](https://github.com/yetone/magpie)
 4. 🗣 Commented on [#149](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/149#issuecomment-7762374206) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
