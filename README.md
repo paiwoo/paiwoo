@@ -54,11 +54,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2378](https://github.com/BytePioneer-AI/codex-host/pull/2378) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-2. 🗣 Commented on [#42450](https://github.com/openai/codex/issues/42450#issuecomment-7784576526) in [openai/codex](https://github.com/openai/codex)
-3. 🗣 Commented on [#10476](https://github.com/yetone/magpie/issues/10476#issuecomment-7784575263) in [yetone/magpie](https://github.com/yetone/magpie)
-4. 🗣 Commented on [#149](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/149#issuecomment-7762374206) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
-5. 🚀 Published release [Task Chimes v0.4.0 · 任务提示音支持 macOS](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.4.0) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
+1. 🚀 Published release [Task Chimes 0.5.1 · 任务提示音](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.5.1) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
+2. 💪 Opened PR [#161](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/161) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
+3. 🚀 Published release [Task Pet 1.2.3 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.3) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
+4. ❗ Opened issue [#2487](https://github.com/BytePioneer-AI/codex-host/issues/2487) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+5. 🗣 Commented on [#42450](https://github.com/openai/codex/issues/42450#issuecomment-7784576526) in [openai/codex](https://github.com/openai/codex)
 <!--END_SECTION:activity-->
 
 </details>
