@@ -51,6 +51,8 @@ export function ranking(data, cfg, at, previous=[]) {
     if (cfg.requireReady && !locked && !(r.readme && (item.meta.title || r.description?.trim()) &&
         (r.release || r.homepageUrl || item.meta.link || (r.guide && r.visual)))) continue;
     active.push(item);
+    // Tools have their own release links and don't compete for a second slot.
+    if (item.meta.tool) continue;
     // A seasonal companion may fill an empty place. It never crowds out another series.
     if (!locked && series && (soloUntil || groups.has(series))) extras.push(item);
     else {

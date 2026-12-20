@@ -16,6 +16,20 @@ export function projects(items,cfg) {
     '<p align="center">📌 '+links.join(' · ')+'</p>']);
 }
 
+function tools(eligible,cfg) {
+  const available=new Map(eligible.filter(x=>x.meta.tool && x.repo.release?.tag).map(x=>[x.name,x]));
+  const rows=[];
+  for (const name of Object.keys(cfg.projects)) {
+    const item=available.get(name);
+    if (!item) continue;
+    const url=base+cfg.owner+'/'+name;
+    const tag=item.repo.release.tag;
+    const version='['+plain(tag)+']('+safeURL(url+'/releases/tag/'+encodeURIComponent(tag))+')';
+    rows.push('- [**'+plain(item.meta.title || name)+'**]('+url+') · '+version+'　'+plain(item.meta.tool));
+  }
+  return rows.length ? lines(['### 🧩 Tools I Build / 我的开源工具','',...rows]) : '';
+}
+
 export function contributions(prs,cfg) {
   const groups=new Map();
   for (const pr of prs) {
@@ -24,19 +38,18 @@ export function contributions(prs,cfg) {
     if (!groups.has(key)) groups.set(key,{name,items:[]});
     groups.get(key).items.push(pr);
   }
-  // Retain the original wording and row order. Newly seen repositories follow those rows.
-  const order=new Map(Object.keys(cfg.contributions).map((key,i)=>[key.toLowerCase(),i]));
-  const pos=name=>order.get(name.toLowerCase())??Number.MAX_SAFE_INTEGER;
-  const rows=[...groups.values()].sort((a,b)=>pos(a.name)-pos(b.name)||b.items.length-a.items.length||a.name.localeCompare(b.name,'en'));
-  const output=['| Repository | Merged PRs | Focus / 主要贡献 |','| --- | :---: | --- |'];
-  for (const {name,items} of rows) {
-    items.sort((a,b)=>Date.parse(b.mergedAt)-Date.parse(a.mergedAt)||b.number-a.number);
-    const recent=items[0];
-    const url=items.length===1 ? base+name+'/pull/'+recent.number : base+name+'/pulls?q=is%3Apr+author%3A'+cfg.owner+'+is%3Amerged';
-    const focus=cfg.contributions[name] || plain(recent.title || 'PR #'+recent.number);
-    output.push('| [**'+name+'**]('+url+') | **'+items.length+'** | '+focus+' |');
+  // A short editorial selection, independent of the all-project totals and recent activity.
+  const output=[];
+  for (const [key,focus] of Object.entries(cfg.contributions)) {
+    const group=groups.get(key.toLowerCase());
+    if (!group || !focus.trim()) continue;
+    groups.delete(key.toLowerCase());
+    const label=cfg.repoLabels?.[key] || group.name;
+    output.push('| [**'+plain(label)+'**]('+base+group.name+') | **'+group.items.length+'** | '+plain(focus)+' |');
+    if (output.length===4) break;
   }
-  return lines(output);
+  if (!output.length) return '';
+  return lines(['| Project | PRs | Focus / 贡献方向 |','| --- | :---: | --- |',...output]);
 }
 
 export function activity(data,prs) {
@@ -65,8 +78,14 @@ export function render(readme,data,cfg,at) {
     if (seen.has(key)) return false;
     seen.add(key);return true;
   });
-  let text=section(readme,'projects',projects(selected,cfg));
-  text=section(text,'contributions',contributions(prs,cfg));
+  const showcase=[projects(selected,cfg),tools(eligible,cfg)].filter(Boolean).join('\n\n');
+  let text=section(readme,'projects',showcase);
+  const count=new Set(prs.map(p=>p.repository.nameWithOwner.toLowerCase())).size;
+  const summary='**'+prs.length+' merged pull request'+(prs.length===1?'':'s')+' across '+
+    count+' open-source project'+(count===1?'':'s')+'.**';
+  const search=base+'search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3A'+cfg.owner+'+-user%3A'+cfg.owner+'&type=pullrequests';
+  const overview=summary+' [全部记录 ↗]('+search+')';
+  text=section(text,'contributions',[overview,contributions(prs,cfg)].filter(Boolean).join('\n\n'));
   text=section(text,'activity',activity(data,prs));
   return {text,selected,eligible,merged:prs.length};
 }

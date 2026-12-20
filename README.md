@@ -33,8 +33,13 @@ AI Agent 构建者 · 内容创作者
 </picture>
 
 <!--START_SECTION:projects-->
-<!-- featured: arc-film-skill,christmas-tree,codexhost-task-chimes -->
-<p align="center">📌 <a href="https://github.com/paiwoo/arc-film-skill">Arc Film</a> · <a href="https://github.com/paiwoo/christmas-tree">粒子圣诞树</a> · <a href="https://github.com/paiwoo/codexhost-task-chimes">Task Chimes</a></p>
+<!-- featured: arc-film-skill,christmas-tree -->
+<p align="center">📌 <a href="https://github.com/paiwoo/arc-film-skill">Arc Film</a> · <a href="https://github.com/paiwoo/christmas-tree">粒子圣诞树</a></p>
+
+### 🧩 Tools I Build / 我的开源工具
+
+- [**Task Pet**](https://github.com/paiwoo/codexhost-task-pet) · [v1.2.4](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.4)　让桌面水獭显示 CodexHost 任务进度。点击任务回到原会话，一键将整组完成提醒标为已读。
+- [**Task Chimes**](https://github.com/paiwoo/codexhost-task-chimes) · [v0.6.0](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.6.0)　用不同的提示音区分任务完成、失败、审批和提问。可只接收 CodexHost 主会话的提醒。
 <!--END_SECTION:projects-->
 
 ---
@@ -42,12 +47,14 @@ AI Agent 构建者 · 内容创作者
 ### 🤝 Open Source Contributions / 开源贡献
 
 <!--START_SECTION:contributions-->
-| Repository | Merged PRs | Focus / 主要贡献 |
+**22 merged pull requests across 4 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
+
+| Project | PRs | Focus / 贡献方向 |
 | --- | :---: | --- |
-| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr+author%3Apaiwoo+is%3Amerged) | **19** | Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复 |
-| [**xintaofei/deepseek-acp**](https://github.com/xintaofei/deepseek-acp/pull/9) | **1** | 升级内置 DSH runtime 至 `0.2.1-rc.2` |
-| [**Jecvay/paseo-dsh-direct**](https://github.com/Jecvay/paseo-dsh-direct/pull/82) | **1** | 保留问题回复并修复晚启动桥接清理逻辑 |
-| [**sduhantao-maker/codexhost-second-brain**](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2) | **1** | 识别 Windows 独立安装的 Codex CLI |
+| [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) | **19** | 将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。 |
+| [**DeepSeek ACP**](https://github.com/xintaofei/deepseek-acp) | **1** | 升级编辑器中的 DeepSeek Harness，支持跨版本迁移和恢复会话。 |
+| [**Paseo DSH Direct**](https://github.com/Jecvay/paseo-dsh-direct) | **1** | 完善 Paseo 与 DeepSeek Harness 之间的问答传递和断连后的进程回收。 |
+| [**Second Brain**](https://github.com/sduhantao-maker/codexhost-second-brain) | **1** | 让会话摘要插件识别 Windows 独立安装版 Codex CLI。 |
 <!--END_SECTION:contributions-->
 
 <details>

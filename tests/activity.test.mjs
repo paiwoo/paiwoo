@@ -70,14 +70,17 @@ test('public releases remain eligible for the feed regardless of the featured pr
   assert.equal(page.selected.length,0); assert.ok(page.text.includes('🚀 Published release [Release #2]'));
 });
 
-test('merge counts update without losing focus copy, new projects appear automatically, duplicates count once',()=>{
+test('all merges count once, but new projects and PR titles never auto-fill editorial rows',()=>{
   const name='BytePioneer-AI/codex-host';
   const data=record();
   data.merged=[pr(name,1),pr(name,2),pr(name,2),{...pr('org/next',9),title:'<test> | fix [v]'}];
   const page=render(original,data,cfg,when(10));
   assert.equal(page.merged,3);
   assert.ok(page.text.includes('| **2** | '+cfg.contributions[name]+' |'));
-  assert.ok(page.text.includes('[**org/next**](https://github.com/org/next/pull/9) | **1** | &lt;test&gt; &#124; fix &#91;v&#93;'));
+  const block=page.text.split('<!--START_SECTION:contributions-->')[1].split('<!--END_SECTION:contributions-->')[0];
+  assert.ok(block.includes('3 merged pull requests across 2 open-source projects.'));
+  assert.doesNotMatch(block,/org\/next|test>|&lt;test|\/pull\/|\/pulls\?/);
+  assert.equal(block.split('github.com/search?').length,2);
   assert.equal(page.text,render(page.text,data,cfg,when(10)).text);
   assert.equal(contributions(data.merged.slice(0,1),cfg).split('\n').length,3);
 });

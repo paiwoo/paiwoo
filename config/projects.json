@@ -18,10 +18,13 @@
       "series": "tree",
       "visual": true
     },
+    "codexhost-task-pet": {
+      "title": "Task Pet",
+      "tool": "让桌面水獭显示 CodexHost 任务进度。点击任务回到原会话，一键将整组完成提醒标为已读。"
+    },
     "codexhost-task-chimes": {
       "title": "Task Chimes",
-      "link": "https://github.com/paiwoo/codexhost-task-chimes/releases/latest",
-      "guide": true
+      "tool": "用不同的提示音区分任务完成、失败、审批和提问。可只接收 CodexHost 主会话的提醒。"
     },
     "christmas-tree-skill": {
       "title": "圣诞树 DIY",
@@ -30,10 +33,16 @@
       "visual": true
     }
   },
+  "repoLabels": {
+    "BytePioneer-AI/codex-host": "CodexHost",
+    "xintaofei/deepseek-acp": "DeepSeek ACP",
+    "Jecvay/paseo-dsh-direct": "Paseo DSH Direct",
+    "sduhantao-maker/codexhost-second-brain": "Second Brain"
+  },
   "contributions": {
-    "BytePioneer-AI/codex-host": "Web/Desktop 预览、原生 Codex `/plan` & goals 接入、heartbeat 与 Grok 兼容修复",
-    "xintaofei/deepseek-acp": "升级内置 DSH runtime 至 `0.2.1-rc.2`",
-    "Jecvay/paseo-dsh-direct": "保留问题回复并修复晚启动桥接清理逻辑",
-    "sduhantao-maker/codexhost-second-brain": "识别 Windows 独立安装的 Codex CLI"
+    "BytePioneer-AI/codex-host": "将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。",
+    "xintaofei/deepseek-acp": "升级编辑器中的 DeepSeek Harness，支持跨版本迁移和恢复会话。",
+    "Jecvay/paseo-dsh-direct": "完善 Paseo 与 DeepSeek Harness 之间的问答传递和断连后的进程回收。",
+    "sduhantao-maker/codexhost-second-brain": "让会话摘要插件识别 Windows 独立安装版 Codex CLI。"
   }
 }

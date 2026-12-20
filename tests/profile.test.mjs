@@ -77,7 +77,7 @@ test('multiple cases and ordering of source pages cannot cause reshuffling on ti
 test('one activity per repository and merged totals exclude private and own PRs',()=>{
   const closed=pr('z/private',5);closed.repository.visibility='PRIVATE';
   const data=record([repo('project')],[pr('a/repo',1,old),pr('a/repo',3),pr('b/repo',4),closed,pr('paiwoo/repo',6)]);
-  const out=render(readme,data,base,now);
+  const out=render(readme,data,{...base,contributions:{'a/repo':'Integration','b/repo':'Compatibility'}},now);
   assert.equal(out.merged,3);
   const activity=section(out.text,'activity');
   assert.ok(activity.includes('🎉 Merged PR [#3]') && !activity.includes('Merged PR [#1]'));
@@ -103,7 +103,7 @@ test('unfinished or undescribed repos never displace a usable project, even if b
 });
 
 test('projects are just links, with no project covers or profile restyling',()=>{
-  const page=render(readme,record([repo('arc-film-skill'),repo('codexhost-task-chimes'),repo('christmas-tree',{homepageUrl:'https://example.org'})]),config,now).text;
+  const page=render(readme,record([repo('arc-film-skill'),repo('codexhost-task-chimes',{release:{tag:'v1',date:now,downloads:2}}),repo('christmas-tree',{homepageUrl:'https://example.org'})]),config,now).text;
   const links=section(page,'projects');
   assert.ok(links.includes('Arc Film') && links.includes('Task Chimes') && links.includes('粒子圣诞树'));
   assert.ok(!links.includes('<img') && !links.includes('<table') && !links.includes('⭐'));
@@ -113,7 +113,7 @@ test('projects are just links, with no project covers or profile restyling',()=>
   const main=page.slice(page.indexOf('</details>'),page.lastIndexOf('<details>'));
   assert.ok(main.includes('🐍 Contribution Activity / 提交轨迹') && main.includes('github-snake-dark.svg'));
   assert.ok(main.includes('🤝 Open Source Contributions / 开源贡献'));
-  assert.ok(main.includes('| Repository | Merged PRs | Focus / 主要贡献 |'));
+  assert.ok(main.includes('全部记录 ↗'));
   assert.ok(page.includes('⚡ Recent GitHub Activity / 最近动态（自动更新）'));
 });
 
@@ -124,6 +124,65 @@ test('a scheduled update drops an expired recommendation, invalid boundaries sto
   const page=render(oldPage,data,cfg,now).text;
   assert.doesNotMatch(page,/xmas/);
   assert.throws(()=>render(oldPage.replace('<!--END_SECTION:projects-->',''),data,base,now),/Invalid section/);
+});
+
+test('curated tools keep their order and releases without taking another project slot',()=>{
+  const released=(name,tag)=>repo(name,{description:'Demo',release:{tag,date:now,downloads:7}});
+  const data=record([released('codexhost-task-chimes','v1.0'),released('codexhost-task-pet','v2.0'),
+    released('visible','v3.0')]);
+  const result=render(readme,data,config,now);
+  assert.deepEqual(result.selected.map(x=>x.name),['visible']);
+  const block=section(result.text,'projects');
+  assert.ok(block.includes('Tools I Build') && block.indexOf('Task Pet')<block.indexOf('Task Chimes'));
+  assert.equal(block.split('Task Pet').length,2);
+  assert.match(block,/codexhost-task-pet[/]releases[/]tag[/]v2[.]0/);
+  data.repositories[1].release.tag='v2.1';
+  const changed=render(result.text,data,config,now).text;
+  assert.ok(section(changed,'projects').includes('[v2.1]') && !changed.includes('v2.0'));
+  assert.equal(render(changed,data,config,now).text,changed);
+});
+
+test('tools use only public active releases and never trust external link fields',()=>{
+  const pet={release:{tag:'v1',date:now,downloads:1}};
+  for (const values of [{visibility:'PRIVATE'},{owner:{login:'elsewhere'}},{isArchived:true},{isFork:true},
+    {isDisabled:true},{isEmpty:true},{isMirror:true},{release:null}]) {
+    const data=record([repo('codexhost-task-pet',{...pet,...values})]);
+    const html=section(render(readme,data,config,now).text,'projects');
+    assert.ok(!html.includes('Task Pet') && !html.includes('Tools I Build'));
+  }
+  const data=record([repo('codexhost-task-pet',{release:{tag:'v1](x)/a',url:'https://bad.example/',date:now,downloads:1}})]);
+  const block=section(render(readme,data,config,now).text,'projects');
+  assert.ok(block.includes('/tag/v1%5D%28x%29%2Fa') && !block.includes('](x)') && !block.includes('bad.example'));
+});
+
+test('headline and selected rows use the same filtered merge set, without linking individual PRs',()=>{
+  const one=pr('outside/X',5);
+  const data=record([], [one,pr('outside/x',5),pr('paiwoo/x',99),{...one,number:6,mergedAt:null},
+    {...one,number:7,author:{login:'someone-else'}}]);
+  const custom={...config,contributions:{'outside/X':'Tools','outside/Y':'Runtime'}};
+  const first=render(readme,data,custom,now).text;
+  assert.ok(first.includes('1 merged pull request across 1 open-source project.'));
+  const block=section(first,'contributions');
+  assert.ok(block.includes('(https://github.com/outside/X)') && !block.includes('/pull/5'));
+  data.merged.push(pr('outside/x',8),pr('outside/Y',9));
+  const next=render(first,data,custom,now).text;
+  assert.ok(next.includes('3 merged pull requests across 2 open-source projects.'));
+  assert.equal(section(next,'contributions').split('| [**').length,3);
+});
+
+test('1,000 merges across 100 projects keep the same four summary rows as 4 merges',()=>{
+  const entries=Array.from({length:100},(_,i)=>['org/tool'+i,'Shared direction '+i]);
+  const info={...config,contributions:Object.fromEntries(entries)};
+  const merges=Array.from({length:1000},(_,i)=>({...pr(entries[i%100][0],i+1),title:'One-off title '+i}));
+  const build=arr=>section(render(readme,record([],arr),info,now).text,'contributions');
+  const few=build(merges.slice(0,4)),many=build(merges);
+  assert.ok(many.includes('1000 merged pull requests across 100 open-source projects.'));
+  assert.equal(many.split('| [**').length-1,4);
+  assert.equal(many.split('| **10** |').length-1,4);
+  assert.equal(many.split('github.com/search?').length-1,1);
+  assert.equal(many.split('\n').length,few.split('\n').length);
+  assert.doesNotMatch(many,/One-off title|\/pull\/|\/pulls\?|Shared direction 4/);
+  assert.equal(many,build([...merges].reverse()));
 });
 
 test('a stale or malformed README is never partly updated; user text is preserved',()=>{
@@ -145,7 +204,8 @@ test('a scheduled refresh recomputes links, activity and PRs together',()=>{
   const updated=render(first,more,base,now).text;
   assert.ok(section(updated,'projects').includes('later'));
   assert.match(section(updated,'activity'),/🎉 Merged PR \[#9\]/);
-  assert.ok(section(updated,'contributions').includes('upstream/project'));
+  assert.ok(section(updated,'contributions').includes('1 merged pull request across 1 open-source project.'));
+  assert.ok(!section(updated,'contributions').includes('upstream/project'));
   more.repositories[0].visibility='PRIVATE';
   assert.ok(!section(render(updated,more,base,now).text,'projects').includes('example'));
 });
