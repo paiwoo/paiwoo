@@ -9,25 +9,26 @@ const escape = text => String(text).replace(/[\r\n\t]+/g,' ').replaceAll('&','&a
 const plain = text => escape(text).replace(/[\\\[\]*_~|\x60]/g,c=>'&#'+c.charCodeAt(0)+';');
 const safeURL = url => url.replace(/[\s()<>]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
 
-export function projects(items,cfg) {
-  if (!items.length) return '';
-  const links=items.map(({name,meta})=>'<a href="'+base+cfg.owner+'/'+name+'">'+escape(meta.title || name)+'</a>');
-  return lines(['<!-- featured: '+items.map(x=>x.name).join(',')+' -->',
-    '<p align="center">📌 '+links.join(' · ')+'</p>']);
+function projectRow({name,meta,repo},cfg) {
+  const url=base+cfg.owner+'/'+name;
+  const summary=meta.summary || meta.tool;
+  // Let GitHub resolve the current release even when the next scheduled refresh is late.
+  const release=repo.release?.tag ? ' [最新版 ↗]('+url+'/releases/latest)' : '';
+  return '- [**'+plain(meta.title || name)+'**]('+url+')'+(summary?'　'+plain(summary):'')+release;
 }
 
-function tools(eligible,cfg) {
-  const available=new Map(eligible.filter(x=>x.meta.tool && x.repo.release?.tag).map(x=>[x.name,x]));
-  const rows=[];
-  for (const name of Object.keys(cfg.projects)) {
-    const item=available.get(name);
-    if (!item) continue;
-    const url=base+cfg.owner+'/'+name;
-    const tag=item.repo.release.tag;
-    const version='['+plain(tag)+']('+safeURL(url+'/releases/tag/'+encodeURIComponent(tag))+')';
-    rows.push('- [**'+plain(item.meta.title || name)+'**]('+url+') · '+version+'　'+plain(item.meta.tool));
-  }
-  return rows.length ? lines(['### 🧩 Tools I Build / 我的开源工具','',...rows]) : '';
+export function projects(items,cfg) {
+  if (!items.length) return '';
+  return lines(['<!-- featured: '+items.map(x=>x.name).join(',')+' -->',
+    '### 🧩 Selected Projects / 精选项目','',...items.map(item=>projectRow(item,cfg))]);
+}
+
+function tools(eligible,selected,cfg) {
+  const shown=new Set(selected.map(x=>x.name));
+  const available=new Map(eligible.filter(x=>!shown.has(x.name) && (x.meta.tool || x.meta.summary) && x.repo.release?.tag)
+    .map(x=>[x.name,x]));
+  const rows=Object.keys(cfg.projects).filter(name=>available.has(name)).map(name=>projectRow(available.get(name),cfg));
+  return rows.length ? lines(['### More Tools / 更多工具','',...rows]) : '';
 }
 
 export function contributions(prs,cfg) {
@@ -78,7 +79,7 @@ export function render(readme,data,cfg,at) {
     if (seen.has(key)) return false;
     seen.add(key);return true;
   });
-  const showcase=[projects(selected,cfg),tools(eligible,cfg)].filter(Boolean).join('\n\n');
+  const showcase=[projects(selected,cfg),tools(eligible,selected,cfg)].filter(Boolean).join('\n\n');
   let text=section(readme,'projects',showcase);
   const count=new Set(prs.map(p=>p.repository.nameWithOwner.toLowerCase())).size;
   const summary='**'+prs.length+' merged pull request'+(prs.length===1?'':'s')+' across '+

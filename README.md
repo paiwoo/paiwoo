@@ -33,13 +33,17 @@ AI Agent 构建者 · 内容创作者
 </picture>
 
 <!--START_SECTION:projects-->
-<!-- featured: arc-film-skill,christmas-tree,photo-clue-skill -->
-<p align="center">📌 <a href="https://github.com/paiwoo/arc-film-skill">Arc Film</a> · <a href="https://github.com/paiwoo/christmas-tree">粒子圣诞树</a> · <a href="https://github.com/paiwoo/photo-clue-skill">photo-clue-skill</a></p>
+<!-- featured: codexhost-task-chimes,photo-clue-skill,arc-film-skill -->
+### 🧩 Selected Projects / 精选项目
 
-### 🧩 Tools I Build / 我的开源工具
+- [**Task Chimes**](https://github.com/paiwoo/codexhost-task-chimes)　只听 CodexHost 主会话的完成、失败、审批和提问提示音。 [最新版 ↗](https://github.com/paiwoo/codexhost-task-chimes/releases/latest)
+- [**Photo Clue**](https://github.com/paiwoo/photo-clue-skill)　从一张旅行照找地点，用不同角度的实拍核对线索。 [最新版 ↗](https://github.com/paiwoo/photo-clue-skill/releases/latest)
+- [**Arc Film**](https://github.com/paiwoo/arc-film-skill)　把城市夜景剪成一段首尾相接的圆弧快切短片。 [最新版 ↗](https://github.com/paiwoo/arc-film-skill/releases/latest)
 
-- [**Task Pet**](https://github.com/paiwoo/codexhost-task-pet) · [v1.2.4](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.4)　让桌面水獭显示 CodexHost 任务进度。点击任务回到原会话，一键将整组完成提醒标为已读。
-- [**Task Chimes**](https://github.com/paiwoo/codexhost-task-chimes) · [v0.6.0](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.6.0)　用不同的提示音区分任务完成、失败、审批和提问。可只接收 CodexHost 主会话的提醒。
+### More Tools / 更多工具
+
+- [**Task Pet**](https://github.com/paiwoo/codexhost-task-pet)　在桌面水獭上查看任务，一键清除整组完成提醒。 [最新版 ↗](https://github.com/paiwoo/codexhost-task-pet/releases/latest)
+- [**Recipro**](https://github.com/paiwoo/recipro)　离线对比两份 X 归档，找出互关关系的变化。 [最新版 ↗](https://github.com/paiwoo/recipro/releases/latest)
 <!--END_SECTION:projects-->
 
 ---
@@ -61,11 +65,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3074](https://github.com/BytePioneer-AI/codex-host/pull/3074) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-2. 🚀 Published release [Photo Clue 0.8.4 · 看图找地点，实拍对照后再揭晓](https://github.com/paiwoo/photo-clue-skill/releases/tag/v0.8.4) in [paiwoo/photo-clue-skill](https://github.com/paiwoo/photo-clue-skill)
-3. 🗣 Commented on [#36289](https://github.com/openai/codex/issues/36289#issuecomment-7981741993) in [openai/codex](https://github.com/openai/codex)
-4. 🚀 Published release [Recipro 0.1.0 · 互关清单](https://github.com/paiwoo/recipro/releases/tag/v0.1.0) in [paiwoo/recipro](https://github.com/paiwoo/recipro)
-5. 🚀 Published release [Task Pet 1.2.4 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.4) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
+1. 🚀 Published release [Task Chimes 0.6.1 · 任务提示音](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.6.1) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
+2. 🎉 Merged PR [#3074](https://github.com/BytePioneer-AI/codex-host/pull/3074) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+3. 🚀 Published release [Photo Clue 0.8.4 · 看图找地点，实拍对照后再揭晓](https://github.com/paiwoo/photo-clue-skill/releases/tag/v0.8.4) in [paiwoo/photo-clue-skill](https://github.com/paiwoo/photo-clue-skill)
+4. 🗣 Commented on [#36289](https://github.com/openai/codex/issues/36289#issuecomment-7981741993) in [openai/codex](https://github.com/openai/codex)
+5. 🚀 Published release [Recipro 0.1.0 · 互关清单](https://github.com/paiwoo/recipro/releases/tag/v0.1.0) in [paiwoo/recipro](https://github.com/paiwoo/recipro)
 <!--END_SECTION:activity-->
 
 </details>

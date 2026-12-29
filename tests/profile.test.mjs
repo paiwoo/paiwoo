@@ -126,19 +126,20 @@ test('a scheduled update drops an expired recommendation, invalid boundaries sto
   assert.throws(()=>render(oldPage.replace('<!--END_SECTION:projects-->',''),data,base,now),/Invalid section/);
 });
 
-test('curated tools keep their order and releases without taking another project slot',()=>{
+test('a featured plugin is listed once and other tools link to the current stable release',()=>{
   const released=(name,tag)=>repo(name,{description:'Demo',release:{tag,date:now,downloads:7}});
   const data=record([released('codexhost-task-chimes','v1.0'),released('codexhost-task-pet','v2.0'),
     released('visible','v3.0')]);
   const result=render(readme,data,config,now);
-  assert.deepEqual(result.selected.map(x=>x.name),['visible']);
+  assert.deepEqual(result.selected.map(x=>x.name),['codexhost-task-chimes','visible']);
   const block=section(result.text,'projects');
-  assert.ok(block.includes('Tools I Build') && block.indexOf('Task Pet')<block.indexOf('Task Chimes'));
+  assert.ok(block.includes('More Tools') && block.indexOf('Task Chimes')<block.indexOf('Task Pet'));
+  assert.equal(block.split('Task Chimes').length,2);
   assert.equal(block.split('Task Pet').length,2);
-  assert.match(block,/codexhost-task-pet[/]releases[/]tag[/]v2[.]0/);
+  assert.match(block,/codexhost-task-pet[/]releases[/]latest/);
   data.repositories[1].release.tag='v2.1';
   const changed=render(result.text,data,config,now).text;
-  assert.ok(section(changed,'projects').includes('[v2.1]') && !changed.includes('v2.0'));
+  assert.equal(section(changed,'projects'),block);
   assert.equal(render(changed,data,config,now).text,changed);
 });
 
@@ -148,11 +149,31 @@ test('tools use only public active releases and never trust external link fields
     {isDisabled:true},{isEmpty:true},{isMirror:true},{release:null}]) {
     const data=record([repo('codexhost-task-pet',{...pet,...values})]);
     const html=section(render(readme,data,config,now).text,'projects');
-    assert.ok(!html.includes('Task Pet') && !html.includes('Tools I Build'));
+    assert.ok(!html.includes('Task Pet') && !html.includes('More Tools'));
   }
   const data=record([repo('codexhost-task-pet',{release:{tag:'v1](x)/a',url:'https://bad.example/',date:now,downloads:1}})]);
   const block=section(render(readme,data,config,now).text,'projects');
-  assert.ok(block.includes('/tag/v1%5D%28x%29%2Fa') && !block.includes('](x)') && !block.includes('bad.example'));
+  assert.ok(block.includes('/releases/latest') && !block.includes('](x)') && !block.includes('bad.example'));
+});
+
+test('only a public guide and stable release let a preferred project replace the fallback',()=>{
+  const release={tag:'v1',date:now,downloads:1};
+  const names=['codexhost-task-chimes','photo-clue-skill','zhihu-search'];
+  const data=record([...names,'arc-film-skill','christmas-tree','christmas-tree-skill','recipro'].reverse()
+    .map(name=>repo(name,{release})));
+  const after='2026-12-25T16:00:00Z';
+  for(const changes of [{readme:false},{release:null},{visibility:'PRIVATE'},{isArchived:true},{isFork:true}]){
+    const incomplete=record(data.repositories.map(r=>r.name==='zhihu-search'?{...r,...changes}:r));
+    const page=render(readme,incomplete,config,after);
+    assert.deepEqual(page.selected.map(x=>x.name),[...names.slice(0,2),'arc-film-skill']);
+    assert.doesNotMatch(section(page.text,'projects'),/Zhihu Search|christmas-tree/);
+  }
+  const result=render(readme,data,config,after);
+  assert.deepEqual(result.selected.map(x=>x.name),names);
+  const block=section(result.text,'projects');
+  assert.ok(block.includes('Photo Clue') && block.includes('Recipro'));
+  assert.equal(block.split('Arc Film').length,2);
+  assert.equal(render(result.text,data,config,after).text,result.text);
 });
 
 test('headline and selected rows use the same filtered merge set, without linking individual PRs',()=>{

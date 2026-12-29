@@ -48,6 +48,8 @@ export function ranking(data, cfg, at, previous=[]) {
     if (until && until<today) continue;
     // This filter is only for featured links. Activity is independent of ranking.
     const r=item.repo;
+    // A featured project needs both a guide and a stable release. Never bypass the public filter.
+    if (item.meta.featureOnRelease && !(r.readme && r.release?.tag)) continue;
     if (cfg.requireReady && !locked && !(r.readme && (item.meta.title || r.description?.trim()) &&
         (r.release || r.homepageUrl || item.meta.link || (r.guide && r.visual)))) continue;
     active.push(item);
@@ -62,7 +64,11 @@ export function ranking(data, cfg, at, previous=[]) {
   }
   const fixed = primary.filter(x => x.meta.locked);
   if (fixed.length>limit) throw new Error('More locked projects than available spaces');
-  const rest = primary.filter(x => !x.meta.locked);
+  for (const name of Object.keys(projects)) {
+    const item = primary.find(x => x.name===name && x.meta.featureOnRelease && !x.meta.locked);
+    if (item && fixed.length<limit) fixed.push(item);
+  }
+  const rest = primary.filter(x => !fixed.includes(x));
   const seats = limit-fixed.length;
   // Start from eligible incumbents. A replacement must beat the weakest by the configured gap.
   const kept = rest.filter(x => previous.includes(x.name)).slice(0,seats);

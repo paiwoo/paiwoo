@@ -6,28 +6,45 @@
   "boostDays": 30,
   "exclude": [],
   "projects": {
+    "codexhost-task-chimes": {
+      "title": "Task Chimes",
+      "featureOnRelease": true,
+      "summary": "只听 CodexHost 主会话的完成、失败、审批和提问提示音。"
+    },
+    "photo-clue-skill": {
+      "title": "Photo Clue",
+      "featureOnRelease": true,
+      "summary": "从一张旅行照找地点，用不同角度的实拍核对线索。"
+    },
+    "zhihu-search": {
+      "title": "Zhihu Search",
+      "featureOnRelease": true,
+      "summary": "让 Agent 读取知乎正文和楼中楼，标明哪些回复还没读全。"
+    },
     "arc-film-skill": {
       "title": "Arc Film",
+      "summary": "把城市夜景剪成一段首尾相接的圆弧快切短片。",
       "link": "https://github.com/paiwoo/arc-film-skill/blob/main/examples/orbit.mp4",
-      "priority": 8,
       "visual": true,
       "guide": true
     },
     "christmas-tree": {
       "title": "粒子圣诞树",
+      "until": "2026-12-25",
       "series": "tree",
       "visual": true
     },
     "codexhost-task-pet": {
       "title": "Task Pet",
-      "tool": "让桌面水獭显示 CodexHost 任务进度。点击任务回到原会话，一键将整组完成提醒标为已读。"
+      "tool": "在桌面水獭上查看任务，一键清除整组完成提醒。"
     },
-    "codexhost-task-chimes": {
-      "title": "Task Chimes",
-      "tool": "用不同的提示音区分任务完成、失败、审批和提问。可只接收 CodexHost 主会话的提醒。"
+    "recipro": {
+      "title": "Recipro",
+      "tool": "离线对比两份 X 归档，找出互关关系的变化。"
     },
     "christmas-tree-skill": {
       "title": "圣诞树 DIY",
+      "until": "2026-12-25",
       "series": "tree",
       "guide": true,
       "visual": true
