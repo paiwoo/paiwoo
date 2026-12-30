@@ -66,8 +66,8 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
-2. 🗣 Commented on [#2527](https://github.com/BytePioneer-AI/codex-host/issues/2527#issuecomment-8182674327) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+1. ❗ Opened issue [#3596](https://github.com/BytePioneer-AI/codex-host/issues/3596) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+2. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
 3. 🗣 Commented on [#1](https://github.com/paiwoo/codex-host/pull/1#issuecomment-8180761908) in [paiwoo/codex-host](https://github.com/paiwoo/codex-host)
 4. 🎉 Merged PR [#213](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/213) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
 5. 🚀 Published release [Zhihu Search 0.1.0 · 知乎检索与阅读](https://github.com/paiwoo/zhihu-search/releases/tag/v0.1.0) in [paiwoo/zhihu-search](https://github.com/paiwoo/zhihu-search)
