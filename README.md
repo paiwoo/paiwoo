@@ -52,7 +52,7 @@ AI Agent 构建者 · 内容创作者
 ### 🤝 Open Source Contributions / 开源贡献
 
 <!--START_SECTION:contributions-->
-**26 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
+**27 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
 
 | Project | PRs | Focus / 贡献方向 |
 | --- | :---: | --- |
@@ -66,11 +66,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3705](https://github.com/BytePioneer-AI/codex-host/pull/3705) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-2. 🗣 Commented on [#11814](https://github.com/yetone/magpie/issues/11814#issuecomment-8273061679) in [yetone/magpie](https://github.com/yetone/magpie)
-3. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
-4. 🗣 Commented on [#1](https://github.com/paiwoo/codex-host/pull/1#issuecomment-8180761908) in [paiwoo/codex-host](https://github.com/paiwoo/codex-host)
-5. 🎉 Merged PR [#213](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/213) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
+1. 🎉 Merged PR [#236](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/236) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
+2. 🚀 Published release [贡献跟进 · Contribution Watch v0.6.0](https://github.com/paiwoo/codexhost-pr-watch/releases/tag/v0.6.0) in [paiwoo/codexhost-pr-watch](https://github.com/paiwoo/codexhost-pr-watch)
+3. 🎉 Merged PR [#3705](https://github.com/BytePioneer-AI/codex-host/pull/3705) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+4. 🗣 Commented on [#11814](https://github.com/yetone/magpie/issues/11814#issuecomment-8273061679) in [yetone/magpie](https://github.com/yetone/magpie)
+5. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
 <!--END_SECTION:activity-->
 
 </details>
