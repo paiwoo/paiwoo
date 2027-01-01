@@ -52,11 +52,11 @@ AI Agent 构建者 · 内容创作者
 ### 🤝 Open Source Contributions / 开源贡献
 
 <!--START_SECTION:contributions-->
-**25 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
+**26 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
 
 | Project | PRs | Focus / 贡献方向 |
 | --- | :---: | --- |
-| [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) | **21** | 将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。 |
+| [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) | **22** | 将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。 |
 | [**DeepSeek ACP**](https://github.com/xintaofei/deepseek-acp) | **1** | 升级编辑器中的 DeepSeek Harness，支持跨版本迁移和恢复会话。 |
 | [**Paseo DSH Direct**](https://github.com/Jecvay/paseo-dsh-direct) | **1** | 完善 Paseo 与 DeepSeek Harness 之间的问答传递和断连后的进程回收。 |
 | [**Second Brain**](https://github.com/sduhantao-maker/codexhost-second-brain) | **1** | 让会话摘要插件识别 Windows 独立安装版 Codex CLI。 |
@@ -66,11 +66,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3596](https://github.com/BytePioneer-AI/codex-host/issues/3596) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-2. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
-3. 🗣 Commented on [#1](https://github.com/paiwoo/codex-host/pull/1#issuecomment-8180761908) in [paiwoo/codex-host](https://github.com/paiwoo/codex-host)
-4. 🎉 Merged PR [#213](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/213) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
-5. 🚀 Published release [Zhihu Search 0.1.0 · 知乎检索与阅读](https://github.com/paiwoo/zhihu-search/releases/tag/v0.1.0) in [paiwoo/zhihu-search](https://github.com/paiwoo/zhihu-search)
+1. 🎉 Merged PR [#3705](https://github.com/BytePioneer-AI/codex-host/pull/3705) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+2. 🗣 Commented on [#11814](https://github.com/yetone/magpie/issues/11814#issuecomment-8273061679) in [yetone/magpie](https://github.com/yetone/magpie)
+3. 🚀 Published release [Task Pet 1.2.8 · 任务宠物](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
+4. 🗣 Commented on [#1](https://github.com/paiwoo/codex-host/pull/1#issuecomment-8180761908) in [paiwoo/codex-host](https://github.com/paiwoo/codex-host)
+5. 🎉 Merged PR [#213](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/213) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
 <!--END_SECTION:activity-->
 
 </details>
