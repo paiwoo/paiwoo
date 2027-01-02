@@ -52,11 +52,11 @@ AI Agent 构建者 · 内容创作者
 ### 🤝 Open Source Contributions / 开源贡献
 
 <!--START_SECTION:contributions-->
-**27 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
+**30 merged pull requests across 5 open-source projects.** [全部记录 ↗](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apaiwoo+-user%3Apaiwoo&type=pullrequests)
 
 | Project | PRs | Focus / 贡献方向 |
 | --- | :---: | --- |
-| [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) | **22** | 将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。 |
+| [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) | **25** | 将 Codex 原生计划与目标管理接入 Web 端，完善多智能体任务跟踪、异常恢复和插件接口。 |
 | [**DeepSeek ACP**](https://github.com/xintaofei/deepseek-acp) | **1** | 升级编辑器中的 DeepSeek Harness，支持跨版本迁移和恢复会话。 |
 | [**Paseo DSH Direct**](https://github.com/Jecvay/paseo-dsh-direct) | **1** | 完善 Paseo 与 DeepSeek Harness 之间的问答传递和断连后的进程回收。 |
 | [**Second Brain**](https://github.com/sduhantao-maker/codexhost-second-brain) | **1** | 让会话摘要插件识别 Windows 独立安装版 Codex CLI。 |
@@ -66,11 +66,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#55117](https://github.com/openai/codex/issues/55117#issuecomment-8286868425) in [openai/codex](https://github.com/openai/codex)
-2. 🎉 Merged PR [#236](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/236) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
-3. 🚀 Published release [贡献跟进 · Contribution Watch v0.6.0](https://github.com/paiwoo/codexhost-pr-watch/releases/tag/v0.6.0) in [paiwoo/codexhost-pr-watch](https://github.com/paiwoo/codexhost-pr-watch)
-4. 🎉 Merged PR [#3705](https://github.com/BytePioneer-AI/codex-host/pull/3705) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-5. 🗣 Commented on [#11814](https://github.com/yetone/magpie/issues/11814#issuecomment-8273061679) in [yetone/magpie](https://github.com/yetone/magpie)
+1. 🎉 Merged PR [#3801](https://github.com/BytePioneer-AI/codex-host/pull/3801) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+2. 💪 Opened PR [#963](https://github.com/WhiteBr1ck/agy-powertools/pull/963) in [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
+3. 🚀 Published release [Task Pet v1.3.0](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.3.0) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
+4. 🚀 Published release [Task Chimes v0.7.0](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.7.0) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
+5. 🗣 Commented on [#55117](https://github.com/openai/codex/issues/55117#issuecomment-8286868425) in [openai/codex](https://github.com/openai/codex)
 <!--END_SECTION:activity-->
 
 </details>
