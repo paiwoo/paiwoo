@@ -66,11 +66,11 @@ AI Agent 构建者 · 内容创作者
 <summary><b>⚡ Recent GitHub Activity / 最近动态（自动更新）</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#963](https://github.com/WhiteBr1ck/agy-powertools/pull/963) in [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
-2. 🎉 Merged PR [#3801](https://github.com/BytePioneer-AI/codex-host/pull/3801) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
-3. 🚀 Published release [Task Pet v1.3.0](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.3.0) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
-4. 🚀 Published release [Task Chimes v0.7.0](https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.7.0) in [paiwoo/codexhost-task-chimes](https://github.com/paiwoo/codexhost-task-chimes)
-5. 🗣 Commented on [#55117](https://github.com/openai/codex/issues/55117#issuecomment-8286868425) in [openai/codex](https://github.com/openai/codex)
+1. 🚀 Published release [贡献跟进 · Contribution Watch v0.7.0](https://github.com/paiwoo/codexhost-pr-watch/releases/tag/v0.7.0) in [paiwoo/codexhost-pr-watch](https://github.com/paiwoo/codexhost-pr-watch)
+2. ❗ Opened issue [#239](https://github.com/BytePioneer-AI/codexhost-extensions-registry/issues/239) in [BytePioneer-AI/codexhost-extensions-registry](https://github.com/BytePioneer-AI/codexhost-extensions-registry)
+3. 🎉 Merged PR [#963](https://github.com/WhiteBr1ck/agy-powertools/pull/963) in [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
+4. 🎉 Merged PR [#3801](https://github.com/BytePioneer-AI/codex-host/pull/3801) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+5. 🚀 Published release [Task Pet v1.3.0](https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.3.0) in [paiwoo/codexhost-task-pet](https://github.com/paiwoo/codexhost-task-pet)
 <!--END_SECTION:activity-->
 
 </details>
